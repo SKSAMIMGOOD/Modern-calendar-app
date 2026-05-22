@@ -1,0 +1,6 @@
+{
+  "name": "Glassy Calendar",
+  "description": "A premium calendar productivity app with a modern Glassmorphism UI, habit tracker, and AI assistant suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
